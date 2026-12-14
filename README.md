@@ -1,7 +1,7 @@
 
 # Amir Mohammad
 
-### Game Engine Developer & Graphics Programmer
+### Game Engine Developer & Graphics Programmer $ software engineer 
 
 Building systems, exploring graphics, and understanding how things work under the hood.
 
@@ -27,7 +27,8 @@ I enjoy understanding how things work internally and building systems from the g
 
 **Languages**
 - C++
-- Java
+- python
+- lua
 
 **Graphics & Rendering**
 - Vulkan
@@ -37,6 +38,10 @@ I enjoy understanding how things work internally and building systems from the g
 - Visual Studio
 - Git
 - GitHub
+- Maya
+- UE5
+- O3de
+  
 
 ---
 
@@ -54,16 +59,12 @@ More projects coming soon.
 
 ## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent)
 
 ---
 
 ## Contact & Social Links
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- Email: YOUR_EMAIL
+- Email: amshafiee1378@gmail.com
 
 ---
 
